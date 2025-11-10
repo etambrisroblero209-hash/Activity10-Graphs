@@ -99,6 +99,6 @@ Task 3:
 
 Both traverse all vertices and edges once, but BFS is better for shortest paths in unweighted graphs, while DFS is better for exploring deep connections or recursion-based problems.
 
-Video: 
+Video: https://youtu.be/Ux9Ezza2s8A
 
 
